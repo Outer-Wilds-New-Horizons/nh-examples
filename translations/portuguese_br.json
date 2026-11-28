@@ -1,0 +1,286 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/translation_schema.json",
+    "DialogueDictionary" :
+    {
+		"Fred" : "Fred",
+		"You looking at something?" : "Procura por algo?",
+		"Aren't you guys all supposed to be dead?" : "Não eram para vocês estarem mortos?",
+		"OH MY GOD A LIVING NOMAI AHHH WHAT HOW?!" : "OH MEU DEUS UM NOMAI VIVO AHHHHH COMO É?!",
+		"Fait beau, eh?" : "Tempo bom, né?",
+		"Nevermind." : "Zoando.",
+		"Oh yeah dude I totally forgot about that, maybe I'll be dead next time." : "Nossa verdade mano. Eu esqueci disso. Morro na próxima vez.",
+		"Speaking of Nomai not being dead, have you seen my cousin? He's supposed to be in this system somewhere." : "Falando de Nomai vivo, tu viu meu primo? Ele está em algum lugar neste sistema solar.",
+		"He said something about anglerfish, so I've been following this Ernesto guy around. I don't think its him though." : "Ele falou sobre tamboril, então persegui esse Ernesto mano aí. Não acho que ele então.",
+		"I'll keep a look out." : "Vou manter os olho nisso.",
+		"Did you try Dark Bramble?" : "Você já foi no Abrolho Sombrio?",
+		"Yessir miller it's me the Nomai." : "Posso ser sim, o Nomai",
+		"I'm just hanging out here man I don't get it." : "Só curtindo aqui mano. Não entendo.",
+		"But you're all supposed to be dead." : "Mas eram para vocês estarem mortos.",
+		"Forget I mentioned it." : "Esqueci que mencionei isso.",
+		"<![CDATA[<i>Did you try Dark Bramble</i>]]> really man, you think I didn't try looking for anglerfish in the place where anglerfish are?" : "<![CDATA[<i>Você foi ao Abrolho Sombrio?</i>]]> sério mesmo, tu pensa que eu não tentei procurar por tamborils onde tem?",
+		"I am deeply offended that you would question me on this." : "Eu estou ofendido com o que me perguntou.",
+		"My bad, forget I asked." : "Desculpe, esqueci que perguntei",
+		"Pas pire." : "Nada mal.",
+		"Ciao big." : "Ciao grande.",
+		
+		"Geswaldo" : "Geraldo",
+		"Hey it's me Geswaldo the magic talking jellyfish." : "Eu sou eu, Geraldo, a água-viva falante.",
+		"I hate you." : "Te odeio", 
+		"I love you." : "Te amo.",
+		"I have to go." : "Tenho que ir.",
+		"Did you want to talk about anything else." : "Quer falar sobre outra coisa?",
+		"Okay... That's pretty rude bro..." : "Tá bom...isso foi bem cruel...",
+		"You're right. I apologize." : "Tá certo. Desculpe.",
+		"I'm sorry but I'm taken." : "Sinto muito, sou casado.",
+		"Oh my bad, they must consider themselves very lucky." : "Desculpe, eles se consideram sortudos.",
+		"Okay nevermind I hate you." : "Tá bem, eu te odeio.",
+		"Okay, say hi to Ernesto for me!" : "Tá bom, diga oi pro Ernesto por mim!",
+
+		"I HATE YOU!": "EU TE ODEIO!",
+		
+		"dead fish" : "Tamboril Morto",
+		"I think this was Ernesto's cousin." : "Acho que um dia isso foi o primo de Ernesto.",
+		
+		"Ernesto" : "Ernesto",
+		"Hey it's me Ernesto the magic talking anglerfish." : "Oi sou eu, Ernesto, o tamboril mágico falante.",
+		"Wow you can talk?" : "Que incrível ver você falando?",
+		"What do you think about Geswaldo." : "O que pensa do Geraldo?",
+		"Where did you guys come from?" : "De onde vocês vieram?",
+		"I'll see you later." : "Tchau. Até logo!",
+		"No I can't. You must be mistaken." : "Não, você que tá biruta.",
+		"Haha that's a joke. I took speaking as an elective in college." : "Haha, pegadinha. Eu classifiquei Falar como avaliativo no colégio.",
+		"Oh." : "Oh.",
+		"I love him, he is my husband." : "Eu amo ele, é meu esposo.",
+		"That's beautiful. I'm so happy for both of you." : "Que lindo. Estou alegre por vocês dois." ,
+		"Me and Geswaldo were visiting my cousin on Wetrock, I don't know about the other two. I don't know those guys." : "Eu e Geraldo estávamos visitando meu primo em Rocha Molhada. Não sei são os outros dois.",
+		"Thanks for the info." : "Obrigado pela informação.",
+		"Bye bye." : "Tchau Tchau.",
+
+		"Woah, how'd you get here": "Uau, como chegou aqui?",
+		"Magic.": "Magia",
+		
+		"Bob's Cousin" : "Primo do Bob",
+		"Oh wow, I didn't expect anyone to hear my distress call." : "Não esperava alguém ouvir meu sinal.",
+		"How do you know my language?" : "Como sabe minha língua?",
+		"How long have you been here?" : "Quanto tempo esteve aqui?",
+		"Oh hey I met your cousin Bob on Timber Hearth!" : "Conheci seu primo, Bob, no Recanto Lenhoso!",
+		"Lazy writing." : "Escrita tardia.",
+		"At least a quarter million years. I ate my own children for sustenance. Their souls have sustained me thus far." : "Pelo menos um quarto de milhão de anos. Comi meus filhos como sustento. A alma deles me sustentou muito.",
+		"Who the hell is Bob?" : "Quem é Bob por acaso?",
+		
+		"Bob" : "Bob",
+		"Hey man how's it going?" : "Ei, mano, como vai?",
+		"Aren't you supposed to kill me?" : "Não eram para me matar?",
+		"What are you doing here?" : "O que faz aqui?",
+		"I want to trigger the credits when I die with custom audio please": "Eu quero ativar os créditos quando morrer com uma música própria.",
+		"Can you teach me how to read gorp?": "Pode me ensinar a ler em Gorp?",
+		"Die NOW!!!!!": "Morre AGORA!!!!!",
+		"Ok. Dies.": "Tá bom, morri.",
+		"Yeah, when it says \"gorp\" that means \"gorp\".": "É, quando dizem gorp significa gorp.",
+		"Consider it done. But maybe if you kill me it'd get overriden I don't know!": "Considere feito. Mas se você me matar e anulo!",
+		"Oh yeah dude I totally forgot about that, maybe next time." : "Ah é, cara. Me esqueci sobre, talvez na próxima vez.",
+		"Yeah." : "É.",
+		"I'm actually a magical wizard and I've been casting some<![CDATA[ <b>crazy</b> ]]>spells on your solar system." : "Sou na verdade um feiticeiro e estou <![CDATA[ <b>modificando</b> ]]> seu sistema solar.",
+		"I put a bunch of sand on some moon, I put rings on some big gas giant..." : "Adicionei areia em uma lua, Coloquei anéis em um gigante gasoso...",
+		"Oh yeah I gave you guys an extra blackhole-whitehole pair, so you're welcome." : "Ah é. Entreguei pra vocês um buraco negro e um buraco branco, então de nada.",
+		"<![CDATA[ <b>Oh</b> ]]>and I threw your planet far from the sun so look out for falling temperatures killing you all in a few months." : "<![CDATA[ <b>Ah</b> ]]>, e eu lancei seu planeta para longe do sol para matar vocês de frio em meses.",
+		"Although you might not be too worried about that now that I think about it." : "Então não estão preocupados com isso agora, penso.",
+		"What?" : "O que?",
+		"Also I think this dialogue is outdated now on this version of New Horizons Examples whoops!": "Desculpe, mas acho que esse diálogo está velho demais para essa versão de New Horizons Examples, opa!",
+		
+		"... Bro I literally just told you." : "...Cara, Eu acabei de contar.",
+
+		"Who are all these guys?": "Quem são todos eles?",
+		"Give me an example of reusing all my current dialogue options." : "Me dê um exemplo de reutilizar todas as opções de diálogo.",
+		"Oh, you can see them too? Thought I had just eaten some bad marshmallows.": "Ah, você também vê eles? Achei que tinha comido marshmallows ruins.",
+		"Actually, maybe I did and you're not here either. Yeah it's probably that. Yeah.": "Na verdade, talvez eu vejo e você não tá aqui ainda. É provavelmente isso.",
+		"Sure thing bud.": "Claro que sim, amigo.",
+		
+		"Slate's Cousin" : "Primo do Ardósia",
+		"Hey." : "Ei.",
+		"Hi Slate!" : "Olá, Ardósia",
+		"What? I'm not Slate, that's my cousin." : "Que? Não sou Ardósia, ele é meu primo.",
+		"Oh my bad. Bye." : "Ah, mil perdões. Tchau.",
+		"Bye." : "Tchau.",
+		
+		
+		
+		"Fred: Fred was here." : "Fred: Fred esteve aqui.",
+
+		"MEGAPIGGY: I've gone crazy.": "MEGAPORCO: Eu enlouqueci.",
+		"MEGAPIGGY: No you haven't.": "MEGAPORCO: Não, eu não estou assim.",
+
+		"It says \"gorp\".": "Significa \"gorp\".",
+		
+		"Dear diary." : "Querido Diário",
+		"Hi it's me Ernesto." : "Sou eu, Ernesto",
+		"I just learned how to write in Nomai yesterday." : "Eu acabei de aprender língua Nomai ontem.",
+		"Wait no this is like a tape recorder right? Ok I just learned how to speak in Nomai yesterday." : "Não, isso é que nem uma fita cassete, né? Tá bom, eu acabei de aprender língua Nomai ontem.",
+    
+		"Beep boop I am a computer." : "Beep Baap, Sou um computador.",
+		"Making New Horizons is rotting my brain." : "Fazer New Horizons está derretendo meu cérebro.",
+		"This is a cry for help please kill me." : "Isto é um socorro, mate me por favor.",
+
+		"Slide reel examples (10m)." : "Apresentação de Slide(10m).",
+		
+		"FRED: Do you want to <![CDATA[<color=lightblue>duo</color>]]> in <![CDATA[<color=red>Fortnite</color>]]>." : "FRED: Querem <![CDATA[<color=lightblue>juntar</color>]]> em <![CDATA[<color=red>Fortnite</color>]]>?",
+		"BOB: No, I'd really rather not." : "BOB: Eu realmente não quero.",
+		"FRED: Okay well does anyone want to play <![CDATA[<color=pink>Among Us</color>]]>." : "FRED: Tá bem, alguém quer jogar <![CDATA[<color=pink>Among Us</color>]]>?",
+		"Ernesto: Yeah I'm down." : "Ernesto: Tô dentro.",
+		"Geswaldo: Sure thing." : "Geraldo: Pode ser.",
+		"Slate: Who even are you people?" : "ARDÓSIA: Quem são todos vocês?",
+		"FRED: My name is Bob." : "FRED: Sou eu, Bob.",
+		"To Dauntless Confidant!": "Para o Amigo Próximo!",
+		"Welcome to... THE THUNDERDOME! One hatchling enters, one hatchling leaves!": "Bem vindos ao THUNDERDOME! Uma criatura entra, uma criatura sai!",
+		"Wow this Nomai scroll spawned in a wall!": "Uau, esse pergaminho Nomai apareceu na parede!",
+		"Use the translation text type \"whiteboard\" to do this.": "Use o translation text type \"whiteboard\" para fazer isso.",
+		"Gabagool.": "Gabagool!",
+		"360 alignment window = teleport pad! also enjoy the kazoo": "Alinhamento de janela em 360° = plataforma de translação! Também curte o mirlitão.",
+
+		"Do you get to the Thunderdome very often?": "Você vai no Thunderdome frequentemente?",
+		"Oh, what am I saying. Of course you don't.": "Ah, o que estava falando. É claro que você não vai.",
+		"Hello.": "Olá.",
+		"Do you prefer...": "Qual você prefere...",
+		"My peoples' technology?": "A tecnologia do meu povo?",
+		"Or the Nomai's technology?": "Ou a tecnologia dos Nomai?",
+		"The choice is yours.": "A escolha é toda sua.",
+		"Your tech!": "Suas tecnologias!",
+		"Nomai tech!": "Tecnologia dos Nomai!",
+		"I'm glad you agree.": "Estou feliz por afirmar.",
+		"Agree to disagree.": "Afirmo desafirmando.",
+
+		"Hey man want to move your spawn point?": "Ei, mano,quer mover ponto de renascimento?",
+		"I want to spawn here!": "Eu quero meu ponto de renascimento aqui!",
+		"I want to spawn under the vessel.":"Eu quero renascer debaixo do Hospedeiro!",
+		"No thanks!":"Não, Obrigado!",
+		"Ok! Consider it done.":"Tá bem! Considere finalizado.",
+		"Okay, let me know if you change your mind.":"Tá bom, conte para mim se mudar de ideia.",
+		"Agh, you scared me!":"Ahhhhhhhgh, você me assustou!",
+		"Sorry.":"Desculpe.",
+		"Hey it's me Ernesto waiting for the jam session to start.": "Ei sou eu, Ernesto esperando a partida começar.",
+		"Play music, NOW!": "Toque música, AGORA!",
+		"Hey it's me etc, go get the others! We need everyone.": "Ei sou eu, etc, vai achar os outros! Nós precisamos de todos.",
+		"Everyone except Geswaldo apparently, who isn't even here. What's up with that!": "Todo mundo menos Geraldo aparentemente, quem não está conosco. O que tem isso!",
+		"Hi Ernesto, you're joining the jam session?": "Olá, Ernesto, você vai ser juntar para a partida?",
+		"Yes, thanks to the power of modding.": "Sim, graças ao poder de modificar o jogo.",
+		"Hey it's me Ernesto, is it time to play music?": "Ei sou eu, Ernesto, é hora de tocar música?",
+		"Jeez okay no need to yell.": "Argh tá bem, não precisa gritar.",
+		"Bye bye forever this time!": "Tchau Tchau, para sempre este tempo!",
+		"Just kidding you can reload the game later, the finality of this moment is ruined!": "Pegadinha! Você pode recarregar o jogo depois, o propósito desse momento é arruinado!",
+		
+		"It's me, definitely Slate and not a Dreamstalker in disguise.": "Sou eu, com certeza Ardósia e não um habitante do Desconhecido.",
+		"Hi Slate and not a Dreamstalker in disguise. You're going to join in, right?": "Oi, Ardósia, que não é um habitante do Desconhecido. Você vai se juntar, né?",
+		"Okay then...": "Tá bem...",
+		"We can't start yet. You still have other travelers to gather.": "Não podemos começar ainda. Você tem que ir atrás dos outros viajantes.",
+		"You're going to join in, right?": "Você vai se juntar conosco, né?",
+		"Sure, why else would I be here!": "Claro, por que não estaria aqui!",
+		"We're all here. Time to start the music. Should I start?": "Todos aqui. Hora de tocar a música. Posso começar?",
+		"Ready to go.": "Pronto para rolar.",
+		"Not yet.": "Não na hora ainda.",
+		"Let's begin.": "Vamos começar.",
+		"Whenever you're ready.": "Quando for na hora, certo.",
+		"It's rewind time.": "É rebobinar o tempo.",
+		"...": "...",
+		"I'm sorry I said that.": "Sinto muito por dizer isso.",
+
+		"Oh no oh god its the Eye of the Universe which is like really really bad and I hate it! Don't go there please it's bad I think!": "Ah não, oh meu deus é o Olho do Universo que é malvado e odeio! Não vai ali por favor é mau, eu penso!",
+		"Okay bye": "Tá bem, tchau."
+
+
+	},
+    "ShipLogDictionary" :
+    {
+		"Unexpected guests" : "Turistas Inesperados",
+		"Visitors" : "Turistas",
+		"When I went to sleep by the campfire only Slate was here, who are these characters?" : "Quando dormi na fogueira, apenas Ardósia estava, quem são essas pessoas?",
+		"I met a talking jellyfish. His name is Geswaldo!" : "Eu conheci uma água-viva falante. Seu nome é Geraldo!",
+		"I met a talking anglerfish named Ernesto!" : "Eu conheci um tamboril falante. Seu nome é Ernesto!",
+		"There's a living Nomai here, just hanging out. His name is Fred." : "Tem um Nomai vivo, só passeando. Seu nome é Fred.",
+		"Some sort of bird guy is here. Bob I think?" : "Tem um tipo coruja aqui. Seu nome é Bob, acho?",
+		"I saw a vision but I don't understand it, maybe some of these new guys left it for me.": "Eu vi uma visão, mas eu não entendi, talvez um desses caras deixaram para mim.",
+		"I pulled a weird vase off the ground.": "Eu coloquei um vaso estranho no chão.",
+		"I found 2 rectangles floating above Timber Hearth. There seems to be some artificial gravity when you go between them.": "Eu encontrei 2 retângulos flutuantes em órbita do Recanto Lenhoso. Eles tem uma gravidade artificial quando vai neles.",
+		"Name Doesn't Matter": "Nome não importa",
+		"A lot of unfamiliar characters are hanging around the village now.": "Um monte de desconhecido passeando na vila agora.",
+		"Wetrock Dream": "Sonhos de uma Rocha Molhada",
+		"I dreamed about Wetrock using a green campfire.": "Eu sonhei sobre Rocha Molhada usando uma fogueira verde.",
+
+		"Wetrock" : "Rocha Molhada",
+		"Ernesto's cousin" : "Primo do Ernesto",
+		"Apparently Ernesto's cousin is on Wetrock." : "Aparentemente, O primo do Ernesto tá em Rocha Molhada.",
+		"It sure is wet." : "É claro que é água.",
+		"I found Ernesto's cousin! They're dead." : "Eu encontrei o primo do Ernesto! Ele tá morto.",
+		
+		"Sand?" : "Areia?",
+		"Sand" : "Areia",
+		"Apparently Fred covered the Attlerock in sand." : "Parece que Fred cobriu a Pedra de Lia com areia.",
+		"Yeah, Attlerock really is covered in sand." : "É, Pedra de Lia agora tem areia.",
+
+		"All the sand on Ash Twin melted into lava, or something, thanks Fred.": "Toda a areia no Gêmeo Cinzento derreteu em lava, obrigado, Fred!",
+		"Yeah Ash Twin is covered in lava, that's a bit of an issue.": "É, Gêmeo Cinzento está coberto em lava, isso é um problema.",
+		
+		"More rings" : "Mais Anéis.",
+		"Well that's slightly less habitable than Giant's Deep." : "Bom, isso é menos habitável que o Profundezas do Gigante.",
+		"Other rings" : "Outros Anéis",
+		"Giant's Deep isn't the only planet with rings." : "Profundezas do Gigante não é o único planeta com anéis.",
+		
+		"Rings" : "Anéis",
+		"Fred put some rings on Giant's Deep for some reason." : "Fred colocou anéis em Profundezas do Gigante por algum motivo.",
+		"I have determined to my satisfaction that there are indeed rings here." : "Eu determinei que é uma satisfação minha que tem anéis ali agora.",
+		"There are four angler fish on Giant's Deep and they do not seem happy to see me." : "Tem 4 tamborils em Profundezas do Gigante e eles não querem contato comigo.",
+		
+		"Some slide reels": "Algumas apresentações em slide",
+		"I saw a slide reel full of numbers.": "Vi um filme cheio de números.",
+		"Frigid Pygmy": "Pigmeu Frígido",
+		
+		"Wow a whole new system with a cool planet!": "Uau, um sistema solar novo com um planeta bacana!"
+
+	},
+	"UIDictionary" :
+    {
+		"Gateway to Sequestered Luminary" : "Entrada para Luz Sequestrada",
+	    "xen.NewHorizonsExamples" : "Luz Sequestrada",
+
+		"Wetrock" : "Rocha Molhada",
+		"Lava Twins" : "Gêmeos Lava",
+		"Lava 1" : "Lava 1",
+		"Lava 2" : "Lava 2",
+		"Lures" : "Iscas",
+		"Luna Lure" : "Isca Lunar",
+		"Terra Lure" : "Isca Terrestre",
+		"Planet of Death": "Planeta da Morte",
+		"Night Light" : "Luz Noturna",
+		"Snowball" : "Bola de Neve",
+		"Ringed Jewel" : "Inferno Anelar",
+		"Devil's Maw" : "Garganta do Diabo",
+		"Light Gateway" : "Entrada para Luz",
+		"Dark Gateway" : "Entrada para Escuridão", 
+		"Puzzle Station": "Estação Quebra-Cabeça",
+		"Hindering Skies": "Poluição Luminosa",
+		"Viridian Flow": "Fluxo Viridiano",
+		"Jade Maw": "Garganta de Jade",
+		"Quantum Planet" : "Planeta Quântico",
+		"Frigid Pygmy" : "Pigmeu Frígido",
+		"Daunting Confidant" : "Amigo Próximo",
+		"Sequestered Luminary" : "Luz Sequestrada",
+
+		"Lure Distress Signal" : "Sinal da Angústia da Isca",
+	    	"Custom Bramble Dimension - Entrance Dimension" : "Dimensão do Abrolho Customizada - Entrada",
+	    	"Custom Bramble Dimension - Deep Dimension" : "Dimensão do Abrolho Customizada - Profundeza"
+		
+    },
+    "AchievementTranslations" : {
+		"EXAMPLES_SIGNAL" : {
+			"Name" : "Nome",
+			"Description" : "Descrição"
+		},
+		"EXAMPLES_DIALOGUE" : {
+			"Name" : "Nome",
+			"Description" : "Descrição"
+		},
+		"EXAMPLES_FACTS" : {
+			"Name" : "Nome",
+			"Description" : "Descrição"
+		}
+	}
+}
